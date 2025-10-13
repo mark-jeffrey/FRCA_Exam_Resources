@@ -1,0 +1,1959 @@
+{
+  "curriculum": "CCT in Anaesthetics - Examination Syllabus",
+  "stage": 2,
+  "stage_name": "Stage 2 Training / Intermediate Level Training",
+  "assessment": "Final FRCA Examination",
+  "published": "2024-10-22",
+  "description": "Complete Final FRCA examination syllabus for Stage 2 training, covering all essential units and key capabilities that may be examined",
+  "coding_format": {
+    "description": "Curriculum codes take the form: 2_DOMAIN_KEYCAP_ITEM",
+    "example": "2_GA_M_1",
+    "components": {
+      "stage": "2 (Stage of training - Stage 2/Intermediate)",
+      "domain": "Domain abbreviation (e.g., GA, POM, PBC, ICM)",
+      "key_capability": "Letter of key capability (A, B, C, etc.)",
+      "item": "Item number for sub-capabilities (1, 2, 3, etc.)"
+    }
+  },
+  "essential_units": {
+    "description": "Seven essential units of training at Intermediate Level that all trainees are expected to complete",
+    "recommended_duration": "4-12 weeks per unit (minimum 20 half-day theatre sessions)",
+    "units": [
+      "Anaesthesia for neurosurgery, neuroradiology and neuro critical care",
+      "Cardiothoracic anaesthesia and cardiothoracic critical care",
+      "Intensive care medicine",
+      {
+        "name": "General duties",
+        "components": [
+          "Airway management",
+          "Day surgery",
+          "Critical incidents",
+          "General, urology and gynaecology",
+          "Head and neck, maxillo-facial and dental surgery",
+          "Management of respiratory and cardiac arrest",
+          "Non-theatre",
+          "Orthopaedic surgery",
+          "Regional",
+          "Sedation",
+          "Transfer medicine",
+          "Trauma and stabilisation"
+        ]
+      },
+      "Obstetrics",
+      "Paediatrics",
+      "Pain medicine"
+    ]
+  },
+  "abbreviations": {
+    "ALI": "Acute Lung Injury",
+    "ALS": "Advanced Life Support",
+    "APACHE": "Acute Physiology and Chronic Health Evaluation (Score)",
+    "APLS": "Advanced Paediatric Life Support",
+    "ARDS": "Acute Respiratory Distress Syndrome",
+    "ASA": "American Society of Anesthesiologists",
+    "ASD": "Atrial septal defect",
+    "AV": "Aortic Valve",
+    "BE": "Base excess",
+    "BIS": "Bispectral index",
+    "BP": "Blood pressure",
+    "BMI": "Body mass index",
+    "BNF": "British national formulary",
+    "CFAM": "Cerebral function analysis monitor",
+    "CFM": "Cerebral function monitor",
+    "CO2": "Carbon dioxide",
+    "COPD": "Chronic Obstructive Pulmonary Disease",
+    "CPEX": "Cardiopulmonary exercise testing",
+    "CSE": "Combined Spinal Epidural",
+    "CSF": "Cerebro spinal fluid",
+    "CSM": "Committee on Safety of Medicines",
+    "CT": "Computerised tomograms",
+    "CVP": "Central venous pressure",
+    "ECG": "Electrocardiogram",
+    "ECHO": "Echocardiogram",
+    "EEG": "Electroencephalogram",
+    "EMG": "Electromyogram",
+    "ENT": "Ear, Nose and Throat",
+    "EPLS": "European Paediatric Life Support",
+    "ERPC": "Evacuation of Retained Products of Conception",
+    "GCS": "Glasgow Coma Score",
+    "GMC": "General Medical Council",
+    "Hb": "Haemoglobin",
+    "IAC": "Initial assessment of competence",
+    "IDD": "Intrathecal drug delivery",
+    "IPPV": "Intermittent positive pressure ventilation",
+    "IRMER": "Ionisation Radiation (Medical Exposure) Regulations",
+    "IT": "Information technology",
+    "IVRA": "Intravenous Regional Anaesthesia",
+    "LiDCO": "Lithium indicator dilution cardiac output",
+    "MAC": "Minimum alveolar concentration",
+    "MH": "Malignant hyperpyrexia",
+    "MRI": "Magnetic resonance imaging",
+    "NAI": "Non-accidental Injury",
+    "NCEPOD": "National Confidential Enquiry into Perioperative Deaths",
+    "NICE": "National Institute for Health and Clinical Excellence",
+    "NO": "Nitric oxide",
+    "NSAID": "Non-steroid anti-inflammatory drug",
+    "ODM": "Oesophageal Doppler Monitor",
+    "PCA": "Patient Controlled Analgesia",
+    "PEA": "Pulseless Electrical Activity",
+    "PFO": "Patent foramen ovale",
+    "PiCCO": "Pulse Contour Continuous Cardiac Output",
+    "PONV": "Postoperative nausea and vomiting",
+    "POSSUM": "Physiological and Operative Severity score for enumeration of Mortality and Morbidity",
+    "PSI": "Pounds per square inch",
+    "Ref": "Reference",
+    "RS": "Respiratory system",
+    "RSI": "Rapid sequence induction",
+    "SIADH": "Syndrome of Inappropriate Anti-Diuretic Hormone",
+    "SpO2": "Saturation of haemoglobin with oxygen",
+    "SVP": "Saturated vapour pressure",
+    "TCI": "Target Controlled Infusions",
+    "TOE": "Transoesophageal Echocardiogram",
+    "VSD": "Ventricular septal defect",
+    "WCC": "White cell count"
+  },
+  "domains": {
+    "generic_professional": [
+      {
+        "code": "PBC",
+        "name": "Professional Behaviours and Communication",
+        "key_capabilities": [
+          {
+            "code": "2_PBC_A",
+            "description": "Guides and advises colleagues who are less experienced than themselves on professional matters"
+          },
+          {
+            "code": "2_PBC_B",
+            "description": "Formulates management plans for patients with complex needs, recognising the limits of their own experience and competence and seeks assistance where appropriate",
+            "sub_items": [
+              {
+                "code": "2_PBC_B_1",
+                "topic": "Risks and benefits of available anaesthetic techniques to patients in a manner they can understand"
+              },
+              {
+                "code": "2_PBC_B_2",
+                "topic": "Formulates an individualised perioperative plan with the patient, using an evidence-based approach"
+              }
+            ]
+          },
+          {
+            "code": "2_PBC_C",
+            "description": "Recognises and reflects on how the behaviour of themselves and others can affect the effective delivery of healthcare and patient safety"
+          },
+          {
+            "code": "2_PBC_D",
+            "description": "Acts as a good role model for more junior colleagues and other members of the multidisciplinary team"
+          },
+          {
+            "code": "2_PBC_E",
+            "description": "Acts and responds appropriately in difficult situations such as medical emergencies, whilst demonstrating professional behaviour and good judgement and maintains situational awareness"
+          },
+          {
+            "code": "2_PBC_F",
+            "description": "Communicates effectively and sensitively when breaking bad news to patients and their relatives, demonstrating awareness of cultural and social differences",
+            "sub_items": [
+              {
+                "code": "2_PBC_F_1",
+                "topic": "The use of 'do not resuscitate' procedures and appropriate limitations of care"
+              }
+            ]
+          },
+          {
+            "code": "2_PBC_G",
+            "description": "Describes the effects of working patterns or lifestyle choices on physical and mental health and takes steps to minimise the impact"
+          }
+        ]
+      },
+      {
+        "code": "MPR",
+        "name": "Management and Professional and Regulatory Requirements",
+        "key_capabilities": [
+          {
+            "code": "2_MPR_A",
+            "description": "Appreciates and participates in the organisation of anaesthetic services within the structure of local hospital management and links to regional tertiary level services",
+            "sub_items": [
+              {
+                "code": "2_MPR_A_1",
+                "topic": "Current local and national guidelines for provision of day surgical services"
+              }
+            ]
+          },
+          {
+            "code": "2_MPR_B",
+            "description": "Applies legal and ethical guidelines to their medical practice, including the legal requirements of consent and shared decision making",
+            "sub_items": [
+              {
+                "code": "2_MPR_B_1",
+                "topic": "Ethical considerations of cadaveric and live-related organ donation for donors, recipients, those close to them and society as a whole"
+              }
+            ]
+          },
+          {
+            "code": "2_MPR_C",
+            "description": "Engages with the departmental management structure and processes required for the delivery of perioperative and anaesthetic services",
+            "sub_items": [
+              {
+                "code": "2_MPR_C_1",
+                "topic": "The key organisational issues surrounding day surgery including suitability of facilities and staffing"
+              }
+            ]
+          },
+          {
+            "code": "2_MPR_D",
+            "description": "Works effectively in the digital environment relating to patient care"
+          }
+        ]
+      },
+      {
+        "code": "SQI",
+        "name": "Safety and Quality Improvement",
+        "key_capabilities": [
+          {
+            "code": "2_SQI_A",
+            "description": "Knows when and how to apply quality improvement science with the aim of improving services while maintaining patient safety",
+            "sub_items": [
+              {
+                "code": "2_SQI_A_1",
+                "topic": "Demonstrates knowledge of audit and other quality assurance activities relevant to day surgery"
+              }
+            ]
+          },
+          {
+            "code": "2_SQI_B",
+            "description": "Recognises the factors influencing reliable care"
+          },
+          {
+            "code": "2_SQI_C",
+            "description": "Demonstrates knowledge of variation with respect to interpreting measurement, understanding types of variation, and differentiating between expected and unwarranted variation"
+          },
+          {
+            "code": "2_SQI_D",
+            "description": "Utilises appropriate measurement techniques for improvement, and demonstrates whether a change has occurred and its impact"
+          },
+          {
+            "code": "2_SQI_E",
+            "description": "Contrasts 'data for assurance' and data for improvement' and uses both data appropriately"
+          },
+          {
+            "code": "2_SQI_F",
+            "description": "Uses simple proactive safety techniques to prevent harm to patients, including the assessment of likelihood and severity of risks",
+            "sub_items": [
+              {
+                "code": "2_SQI_F_1",
+                "topic": "Awareness of safety procedures to prevent wrong sided nerve blocks"
+              }
+            ]
+          },
+          {
+            "code": "2_SQI_G",
+            "description": "Matches expertise and resources to the level of clinical risk posed to patients"
+          },
+          {
+            "code": "2_SQI_H",
+            "description": "Describes the impact of anaesthetists' actions on patient safety more broadly in the hospital and wider healthcare system",
+            "sub_items": [
+              {
+                "code": "2_SQI_H_1",
+                "topic": "The potential impact of anaesthetic technique on patient outcome"
+              },
+              {
+                "code": "2_SQI_H_2",
+                "topic": "The effects of deviation from normal physiological parameters on short and long-term outcomes"
+              },
+              {
+                "code": "2_SQI_H_3",
+                "topic": "Sustainability in healthcare and environmental effects of anaesthetic agents"
+              }
+            ]
+          },
+          {
+            "code": "2_SQI_I",
+            "description": "Describes the principles of medication safety",
+            "sub_items": [
+              {
+                "code": "2_SQI_I_1",
+                "topic": "Management of existing medications and pre-operative appropriate changes"
+              },
+              {
+                "code": "2_SQI_I_2",
+                "topic": "Use of antibiotics and other measures to reduce the risk of infection"
+              }
+            ]
+          },
+          {
+            "code": "2_SQI_J",
+            "description": "Explains the process of critical incident follow-up",
+            "sub_items": [
+              {
+                "code": "2_SQI_J_1",
+                "topic": "Outline appropriate follow up of an unexpected difficult intubation"
+              },
+              {
+                "code": "2_SQI_J_2",
+                "topic": "Communication with patients regarding adverse events and organises appropriate follow up (Duty of candour)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "SG",
+        "name": "Safeguarding",
+        "key_capabilities": [
+          {
+            "code": "2_SG_A",
+            "description": "Identifies, documents, and acts on child protection and vulnerable patient concerns",
+            "sub_items": [
+              {
+                "code": "2_SG_A_1",
+                "topic": "The importance of a comprehensive knowledge of Child Protection and how to be responsible for taking appropriate action when non-accidental injury is suspected"
+              }
+            ]
+          },
+          {
+            "code": "2_SG_B",
+            "description": "Communicates effectively with appropriate teams, appreciating the issues of confidentiality, consent, information sharing and data protection"
+          },
+          {
+            "code": "2_SG_C",
+            "description": "Applies the principles of adult safeguarding: empowerment, prevention, proportionality, protection, accountability, partnership"
+          },
+          {
+            "code": "2_SG_D",
+            "description": "Applies the mental capacity legislation in clinical practice to protect the safety of individuals and society, and to address appropriate consent to treatment",
+            "sub_items": [
+              {
+                "code": "2_SG_D_1",
+                "topic": "The place of the Mental Capacity Act in relation to the provision of ECT"
+              },
+              {
+                "code": "2_SG_D_2",
+                "topic": "Problems associated with anaesthesia (including dental) distant to the theatre setting, including consent, the specific needs of patients with learning disabilities, Child Protection, and the Mental Capacity Act"
+              }
+            ]
+          },
+          {
+            "code": "2_SG_E",
+            "description": "Describes the needs and support required for people with learning disabilities, autism, acute confusion, dementia, and mental illness",
+            "sub_items": [
+              {
+                "code": "2_SG_E_1",
+                "topic": "The physical and psychological needs of patients who present for ECT"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "RMD",
+        "name": "Research and Managing Data",
+        "key_capabilities": [
+          {
+            "code": "2_RMD_A",
+            "description": "Assesses the quality of research and its place in the literature when considering changes to practice"
+          },
+          {
+            "code": "2_RMD_B",
+            "description": "Can communicate to patients, the public and colleagues the strengths and limitations of evidence underlying anaesthetic and perioperative practice",
+            "sub_items": [
+              {
+                "code": "2_RMD_B_1",
+                "topic": "Common causes of maternal morbidity and mortality, including national reports"
+              }
+            ]
+          },
+          {
+            "code": "2_RMD_C",
+            "description": "Develops the ability to critically appraise published literature"
+          },
+          {
+            "code": "2_RMD_D",
+            "description": "Describes key approaches to improving patient outcomes through research including: clinical trials, stratified medicine, genomics, informatics, qualitative techniques, systematic review and meta-analysis, health services research",
+            "sub_items": [
+              {
+                "code": "2_RMD_D_1",
+                "topic": "The simple aspects of study design defining the outcome measures and the uncertainty of measuring them"
+              }
+            ]
+          },
+          {
+            "code": "2_RMD_E",
+            "description": "Explains the details of data protection in research"
+          },
+          {
+            "code": "2_RMD_F",
+            "description": "Describes the key components of research and its governance with emphasis on ethical considerations and ethics committees, translation into practice and the roles of Trust and University research and development departments"
+          },
+          {
+            "code": "2_RMD_G",
+            "description": "Applies a variety of statistical techniques used in research and understands their strengths and limitations",
+            "sub_items": [
+              {
+                "code": "2_RMD_G_1",
+                "topic": "The difference between statistical and clinical significance"
+              },
+              {
+                "code": "2_RMD_G_2",
+                "topic": "The limits of clinical trials"
+              },
+              {
+                "code": "2_RMD_G_3",
+                "topic": "The basics of systemic review and its pitfalls"
+              },
+              {
+                "code": "2_RMD_G_4",
+                "topic": "How to define a clinical research question"
+              },
+              {
+                "code": "2_RMD_G_5",
+                "topic": "The effects of bias"
+              },
+              {
+                "code": "2_RMD_G_6",
+                "topic": "The use of controls, placebos, randomisation, and binding exclusion criteria"
+              },
+              {
+                "code": "2_RMD_G_7",
+                "topic": "Statistical issues including sample size and ethical issues"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "specialty_specific": [
+      {
+        "code": "POM",
+        "name": "Perioperative Medicine and Health Promotion",
+        "key_capabilities": [
+          {
+            "code": "2_POM_A",
+            "description": "Delivers high quality, individualised perioperative care to ASA 1-4 patients for elective surgery and ASA 1-3 emergency patients, focusing on optimising patient experience and outcome",
+            "sub_items": [
+              {
+                "code": "2_POM_A_1",
+                "topic": "The Identification and assessment of pathology in or around the airway, including but not limited to: History and examination, Anaesthetic chart review, Interpretation of investigations such as lateral C-spine X-ray, cross sectional imaging of the upper airway (MRI/CT), flow volume loops, nasendoscopy, Discussion with surgeons"
+              },
+              {
+                "code": "2_POM_A_2",
+                "topic": "The preoperative assessment of patients with particular reference to associated co-morbidities and complex planned surgery. Including those for cardiothoracic, neuro, general, airway and plastic procedures"
+              }
+            ]
+          },
+          {
+            "code": "2_POM_B",
+            "description": "Liaises appropriately with other healthcare professionals to optimise patient care",
+            "sub_items": [
+              {
+                "code": "2_POM_B_1",
+                "topic": "Balances the need for early surgery against the need for further investigation, prehabilitation and pre-optimisation"
+              },
+              {
+                "code": "2_POM_B_2",
+                "topic": "Contributes to discharge planning"
+              }
+            ]
+          },
+          {
+            "code": "2_POM_C",
+            "description": "Explains the principles of shared decision making",
+            "sub_items": [
+              {
+                "code": "2_POM_C_1",
+                "topic": "Shared decision making in the context of planning peri-operative care"
+              },
+              {
+                "code": "2_POM_C_2",
+                "topic": "How a multidisciplinary team approach improves patient recovery and outcomes"
+              }
+            ]
+          },
+          {
+            "code": "2_POM_D",
+            "description": "Makes appropriate plans to mitigate co-morbidities and their treatment in the perioperative period, with particular reference to less common cardiovascular, neurological, respiratory, endocrine, haematological and rheumatological diseases",
+            "sub_items": [
+              {
+                "code": "2_POM_D_1",
+                "topic": "Understanding of the principles of anaesthesia for patients with neurological disease including but not limited to: Guillain-Barré, Myasthenia gravis, Myasthenic syndrome, Dystrophia myotonica, Muscular dystrophy, Paraplegia and long-term spinal cord damage"
+              },
+              {
+                "code": "2_POM_D_2",
+                "topic": "The abnormalities found in the adult patient with congenital heart disease [including corrected or partially corrected], and the implications for anaesthesia in these patients"
+              },
+              {
+                "code": "2_POM_D_3",
+                "topic": "The effects of chemotherapy/radiotherapy and the implications for anaesthesia"
+              },
+              {
+                "code": "2_POM_D_4",
+                "topic": "The perioperative management of patients undergoing transplant surgery"
+              },
+              {
+                "code": "2_POM_D_5",
+                "topic": "The perioperative management of patients with transplanted organs for non-transplant surgery"
+              },
+              {
+                "code": "2_POM_D_6",
+                "topic": "Appropriate preoperative strategies for minimising the use of blood products"
+              },
+              {
+                "code": "2_POM_D_7",
+                "topic": "Assessment of the patient with complex comorbidities taking account of their individual needs and requirements including those with cardiac, respiratory, and renal disease"
+              },
+              {
+                "code": "2_POM_D_8",
+                "topic": "Endocrine abnormalities of significance to anaesthesia – e.g., Cushing's, Addison's, diabetes mellitus, thyroid/pituitary disease, phaeochromocytoma and the stress response"
+              }
+            ]
+          },
+          {
+            "code": "2_POM_E",
+            "description": "Appreciates how integrated care pathways influence patient outcomes",
+            "sub_items": [
+              {
+                "code": "2_POM_E_1",
+                "topic": "The principles of enhanced recovery programmes"
+              },
+              {
+                "code": "2_POM_E_2",
+                "topic": "The strategies for prehabilitation and patient optimisation and the limits of such strategies"
+              }
+            ]
+          },
+          {
+            "code": "2_POM_F",
+            "description": "Describes the use and limitations of common risk-scoring systems",
+            "sub_items": [
+              {
+                "code": "2_POM_F_1",
+                "topic": "Peri-operative risk assessment in patients with cardiac/respiratory disease or other co-morbidities, using common scoring systems including but not exclusively Lees RCRI, SORT, PPOSSUM, ACS NSQIP etc"
+              },
+              {
+                "code": "2_POM_F_2",
+                "topic": "The uses and limitations of common risk scoring systems"
+              }
+            ]
+          },
+          {
+            "code": "2_POM_G",
+            "description": "Recognises when advanced physiological testing is indicated, interpreting the data to help stratify risk",
+            "sub_items": [
+              {
+                "code": "2_POM_G_1-9",
+                "topic": "Advanced physiological testing and cardiopulmonary exercise testing both formal (CPET) and informal (six-minute shuttle tests), Scoring systems, Measures of functional capacity (including cardiopulmonary exercise testing), Echocardiography"
+              }
+            ]
+          },
+          {
+            "code": "2_POM_H",
+            "description": "Applies basic sciences to perioperative care",
+            "sub_items": [
+              {
+                "code": "2_POM_H_1",
+                "topic": "The pathophysiological changes and organ dysfunction associated with cardiac disease, and implications in the perioperative period"
+              },
+              {
+                "code": "2_POM_H_2",
+                "topic": "The causes, pathophysiology and management of obstructive sleep apnoea and the surgical procedures used to treat"
+              },
+              {
+                "code": "2_POM_H_3",
+                "topic": "The anaesthetic complications related to disturbance of fluid balance, oedema, and dehydration"
+              },
+              {
+                "code": "2_POM_H_4",
+                "topic": "The rationale for and principles of perioperative haemodynamic management and optimisation, including management of phaeochromocytoma"
+              },
+              {
+                "code": "2_POM_H_5",
+                "topic": "Recognises that a relatively large proportion of patients requiring ophthalmic surgery are elderly and understands their particular needs including, but not exclusively, the effects of physiological changes associated with ageing and altered pharmacological responses"
+              }
+            ]
+          },
+          {
+            "code": "2_POM_I",
+            "description": "Applies the principles of public health interventions such as smoking cessation, reducing obesity and alcohol intake",
+            "sub_items": [
+              {
+                "code": "2_POM_I_1",
+                "topic": "The effects of smoking, excessive alcohol/drugs, and obesity on health"
+              }
+            ]
+          },
+          {
+            "code": "2_POM_J",
+            "description": "Recognises the potential harms of health care interventions"
+          },
+          {
+            "code": "2_POM_K",
+            "description": "Explains how religious, cultural, and lifestyle factors may influence healthcare choices, such as blood transfusions, implants, and use of animal derived products",
+            "sub_items": [
+              {
+                "code": "2_POM_K_1",
+                "topic": "The particular sensitivity of patient choice even when this is not in line with accepted evidence based best practice e.g., choice of birth plan, and refusal of blood products"
+              },
+              {
+                "code": "2_POM_K_2",
+                "topic": "How ethnicity and patient diversity may influence conduct of anaesthesia"
+              }
+            ]
+          },
+          {
+            "code": "2_POM_L",
+            "description": "Describes the needs and roles of carers and those providing support in the perioperative period and applies this to practice"
+          },
+          {
+            "code": "2_POM_M",
+            "description": "Describes the requirement for postoperative organ support and its limitations"
+          },
+          {
+            "code": "2_POM_N",
+            "description": "Applies end of life care as part of a multidisciplinary team"
+          },
+          {
+            "code": "2_POM_O",
+            "description": "Explains and acts on the importance of perioperative management of haematological conditions including anaemia and coagulopathy",
+            "sub_items": [
+              {
+                "code": "2_POM_O_1",
+                "topic": "Management of concurrent use of anticoagulant/antiplatelet therapy"
+              },
+              {
+                "code": "2_POM_O_2",
+                "topic": "Management of peri-operative anaemia"
+              }
+            ]
+          },
+          {
+            "code": "2_POM_P",
+            "description": "Recognises the factors associated with abnormal perioperative nutritional states and applies strategies to mitigate risks where appropriate",
+            "sub_items": [
+              {
+                "code": "2_POM_P_1",
+                "topic": "Nutritional assessment techniques including laboratory tests"
+              },
+              {
+                "code": "2_POM_P_2",
+                "topic": "Clinical consequences of poor nutritional status: including wound healing, infection, cardiovascular stability, thermoregulation, respiratory control"
+              }
+            ]
+          },
+          {
+            "code": "2_POM_Q",
+            "description": "Applies adjustments required that co-existing disease and surgical complexity have on the conduct of anaesthesia and perioperative care, including frailty, cognitive impairment and the impact of substance abuse or obesity",
+            "sub_items": [
+              {
+                "code": "2_POM_Q_1",
+                "topic": "Perioperative implications of bariatric surgery"
+              }
+            ]
+          },
+          {
+            "code": "2_POM_R",
+            "description": "Demonstrates adjustments in perioperative care for children with co-morbidity"
+          },
+          {
+            "code": "2_POM_S",
+            "description": "Plans appropriate obstetric anaesthetic care for all parturients collaboratively with the wider multi-disciplinary team"
+          },
+          {
+            "code": "2_POM_T",
+            "description": "Recognises and manages critical illness in patients, including immediate resuscitation, and leads the care of acute obstetric emergencies",
+            "sub_items": [
+              {
+                "code": "2_POM_T_1",
+                "topic": "Recognition and management of amniotic fluid embolus"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "GA",
+        "name": "General Anaesthesia",
+        "key_capabilities": [
+          {
+            "code": "2_GA_A",
+            "description": "Explains the specific factors in providing safe anaesthetic care for patients at extremes of age, including neonates, children, and older people with frailty, and implements these in practice",
+            "sub_items": [
+              {
+                "code": "2_GA_A_1",
+                "topic": "Knowledge of applied basic sciences to all age groups including neonates and the elderly"
+              },
+              {
+                "code": "2_GA_A_2",
+                "topic": "Influence of age on drug pharmacokinetics and pharmacodynamics"
+              },
+              {
+                "code": "2_GA_A_3",
+                "topic": "Use strategies to minimise post-operative cognitive dysfunction"
+              },
+              {
+                "code": "2_GA_A_4",
+                "topic": "Chooses appropriate choice of anaesthetic technique for patients with complex comorbidities"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_B",
+            "description": "Provides appropriate anaesthesia care for patients undergoing day case surgery in all settings",
+            "sub_items": [
+              {
+                "code": "2_GA_B_1",
+                "topic": "Demonstrates knowledge of advances and controversies in anaesthesia for day surgery"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_C",
+            "description": "Describes the principles of intra-operative haemostasis and manages major haemorrhage",
+            "sub_items": [
+              {
+                "code": "2_GA_C_1",
+                "topic": "Principles of management of intra-operative haemostasis"
+              },
+              {
+                "code": "2_GA_C_2",
+                "topic": "Management of massive blood loss including the use of rapid infusion devices"
+              },
+              {
+                "code": "2_GA_C_3",
+                "topic": "Use of blood conservation strategies in orthopaedic surgery including the use of cell salvage when major haemorrhage is predicted"
+              },
+              {
+                "code": "2_GA_C_4",
+                "topic": "Management of haemorrhage within trauma including use of permissive hypotension, tranexamic acid, and knowledge of relevant studies"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_D",
+            "description": "Provides safe care for ASA 1-3 adult patients with multiple injuries from arrival in hospital to post-operative care and seeks help appropriately",
+            "sub_items": [
+              {
+                "code": "2_GA_D_1",
+                "topic": "Perioperative anaesthetic management of patients with multiple injuries including head, facial, neck/spinal, thoracic, abdominal, pelvic, and peripheral trauma"
+              },
+              {
+                "code": "2_GA_D_2",
+                "topic": "Implications, prevention and management of coagulopathy, hypothermia, and acidosis in multiply injured patients"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_E",
+            "description": "Describes the anaesthetic-related problems associated with trauma including burns, poisoning, electrical injuries, and drowning",
+            "sub_items": [
+              {
+                "code": "2_GA_E_1",
+                "topic": "Management of acute poisoning: including but not limited to, aspirin, paracetamol, opioids, aminophylline, digoxin, ecstasy and other social drugs, antidepressants, alcohol"
+              },
+              {
+                "code": "2_GA_E_2",
+                "topic": "Initial assessment, management, and resuscitation of patients with: Severe burns, Electrical injuries, Drowning and near drowning, Crush injuries, Hypothermia"
+              },
+              {
+                "code": "2_GA_E_3",
+                "topic": "Explains the principles of anaesthetic management of burns patients for surgery including dressing changes, grafting and related procedures"
+              },
+              {
+                "code": "2_GA_E_4",
+                "topic": "Pathophysiology of burn injury including thermal airway injury, smoke inhalation and fluid loss"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_F",
+            "description": "Applies physiological & pharmacological principles to reduce the risk of secondary brain injury in patients presenting with a severe head injury",
+            "sub_items": [
+              {
+                "code": "2_GA_F_1",
+                "topic": "Strategies for minimising secondary brain injury in patients with multiple injuries"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_G",
+            "description": "Recognises, mitigates against risks and manages complications relating to patient positioning during surgery, including reference to the obese patient",
+            "sub_items": [
+              {
+                "code": "2_GA_G_1",
+                "topic": "Anatomy relevant to the avoidance of injury to patients due to posture and positioning during anaesthesia"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_H",
+            "description": "Applies a sound understanding of anatomy, physiology, biochemistry, pharmacology, physics and clinical measurement to anaesthetic practice (may be incorporated into other sections)",
+            "sub_items": [
+              {
+                "code": "2_GA_H_1",
+                "topic": "Relevant anatomy for anaesthetic procedures and understanding of surgical operations"
+              },
+              {
+                "code": "2_GA_H_2",
+                "topic": "Drug toxicity - causes and avoidance. Management of malignant hyperthermia. Potential risks of drug additives"
+              },
+              {
+                "code": "2_GA_H_3",
+                "topic": "Therapeutics in pathologic states"
+              },
+              {
+                "code": "2_GA_H_4",
+                "topic": "Problems of drug dependency and addiction"
+              },
+              {
+                "code": "2_GA_H_5",
+                "topic": "Assessment of cognitive dysfunction issues such as delirium, POCD and dementia, and implications"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_I",
+            "description": "Safely manages patients with complex airways including the ability to perform video laryngoscopy with local supervision",
+            "sub_items": [
+              {
+                "code": "2_GA_I_1",
+                "topic": "Anatomy of the airway including anatomical knowledge relevant to the performance of fibre-optic intubation"
+              },
+              {
+                "code": "2_GA_I_2",
+                "topic": "Risks associated with fibreoptic endotracheal intubation and the process of obtaining consent for this procedure"
+              },
+              {
+                "code": "2_GA_I_3",
+                "topic": "The anaesthetic management of potential threats to the airway, including: External compression, Foreign body/blood clots/masses, Inhalational injury/inflammation, Blunt and penetrating trauma, Use of video laryngoscopes/fibreoptic scopes/tracheostomy"
+              },
+              {
+                "code": "2_GA_I_4",
+                "topic": "Indications for tracheostomy"
+              },
+              {
+                "code": "2_GA_I_5",
+                "topic": "The principles of anaesthesia for tracheostomy"
+              },
+              {
+                "code": "2_GA_I_6",
+                "topic": "Principles of tracheostomy care and management of complications including obstructed/misplaced tracheostomy (including in children)"
+              },
+              {
+                "code": "2_GA_I_7",
+                "topic": "The specialised airway techniques used for laser surgery in, or near the airway and hazards associated with the use of laser"
+              },
+              {
+                "code": "2_GA_I_8",
+                "topic": "The principles of anaesthesia for major head and neck surgery and the pathophysiological changes and co-morbidities associated with head and neck cancer"
+              },
+              {
+                "code": "2_GA_I_9",
+                "topic": "Commonly used methods of local and general anaesthesia for patients having surgery on or below the vocal cords including techniques of ventilation"
+              },
+              {
+                "code": "2_GA_I_10",
+                "topic": "The principles of the recognition and appropriate management of acute ENT emergencies, including bleeding tonsils, epiglottis, croup, and inhaled foreign body"
+              },
+              {
+                "code": "2_GA_I_11",
+                "topic": "The emergency management of fractures of the face and other maxillo-facial emergencies such as intra-oral abscesses, and other causes of upper airway obstruction"
+              },
+              {
+                "code": "2_GA_I_12",
+                "topic": "Recognition of supra-glottic airway obstruction and the indications/contra-indications of different airway devices to bypass such obstruction"
+              },
+              {
+                "code": "2_GA_I_13",
+                "topic": "Management of failed intubation protocols including front of neck access techniques"
+              },
+              {
+                "code": "2_GA_I_14",
+                "topic": "The principles of shared decision making when managing complex airways and the benefits and limitations of flexible nasendoscopy"
+              },
+              {
+                "code": "2_GA_I_15",
+                "topic": "The benefits of advanced imaging techniques when assessing complex airways such as CT and 3D reconstruction of the airway and virtual endoscopy"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_J",
+            "description": "Manages non-complex shared airway surgery with distant supervision",
+            "sub_items": [
+              {
+                "code": "2_GA_J_1",
+                "topic": "Discuss the risks and benefits of using various supraglottic airways for IPPV or SV"
+              },
+              {
+                "code": "2_GA_J_2",
+                "topic": "The use of high flow nasal oxygen"
+              },
+              {
+                "code": "2_GA_J_3",
+                "topic": "Management of patients undergoing nasal and middle ear surgery"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_K",
+            "description": "Explains the problems associated with laparoscopic, endoscopic and open procedures, including those with major blood loss, and provides safe general anaesthesia for these procedures with distant supervision for ASA 1 to 3 adult patients",
+            "sub_items": [
+              {
+                "code": "2_GA_K_1-7",
+                "topic": "Management of procedures including: Pancreatic and liver resection, Oesophagectomy (including one lung ventilation), Resection of neuroendocrine tumours e.g. Carcinoid and phaeochromocytoma, Splenectomy, Resection of retroperitoneal masses, Robotic procedures (e.g. cystoprostatectomy and nephrectomy)"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_L",
+            "description": "Provides safe general anaesthesia for diagnostic and therapeutic procedures in the non-theatre environment but within the hospital setting for ASA 1-3 adult patients independently, recognising when this is inappropriate",
+            "sub_items": [
+              {
+                "code": "2_GA_L_1",
+                "topic": "The different techniques of anaesthesia either diagnostic or therapeutic for both elective and emergency procedures in the non-theatre environment e.g. radiology (X-Ray, CT and MRI), angiography, radiotherapy, ECT, endoscopy and the emergency department"
+              },
+              {
+                "code": "2_GA_L_2",
+                "topic": "Explains the problems of providing of safe post-anaesthetic care for patients in the non-theatre environment"
+              },
+              {
+                "code": "2_GA_L_3",
+                "topic": "The unique safety precautions required in each of the environments, particularly MRI"
+              },
+              {
+                "code": "2_GA_L_4",
+                "topic": "Explains the rationale for the choice of anaesthetic technique for ECT and the physiological effects of this treatment"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_M",
+            "description": "Applies relevant anatomical, physiological and pharmacological principles to neurosurgical patients",
+            "sub_items": [
+              {
+                "code": "2_GA_M_1",
+                "topic": "Relevance of anatomy of the skull, skull base, vertebral column, CSF circulation and cerebral blood flow and central nervous system related to neuroanaesthetic practice"
+              },
+              {
+                "code": "2_GA_M_2",
+                "topic": "Relevance of applied physiology and pathophysiology of the central nervous system related to neuroanaesthetic practice including interventional procedures"
+              },
+              {
+                "code": "2_GA_M_3",
+                "topic": "Consciousness and sleep"
+              },
+              {
+                "code": "2_GA_M_4",
+                "topic": "Depth of anaesthesia – effects of anaesthetics on neurotransmission"
+              },
+              {
+                "code": "2_GA_M_5",
+                "topic": "Techniques for measuring and decreasing the intra-cranial pressure"
+              },
+              {
+                "code": "2_GA_M_6",
+                "topic": "How drugs can Impact on neurophysiological monitoring"
+              },
+              {
+                "code": "2_GA_M_7",
+                "topic": "The specific risks of venous thromboembolic disease in neurosurgical patients and how these are managed"
+              },
+              {
+                "code": "2_GA_M_8",
+                "topic": "The principles of CSF drainage, including its use in complex endovascular aneurysm cases and the management of spinal cord ischaemia post thoracic aneurysm/complex EVAR"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_N",
+            "description": "Provides safe anaesthetic care to ASA 1-3 adults for simple elective and emergency intracranial, spinal and neuroradiology procedures under local supervision",
+            "sub_items": [
+              {
+                "code": "2_GA_N_1",
+                "topic": "Perioperative anaesthetic management of patients for neurosurgery and neuroradiology"
+              },
+              {
+                "code": "2_GA_N_2",
+                "topic": "Understanding of anaesthesia for neurosurgical and neuroradiological procedures"
+              },
+              {
+                "code": "2_GA_N_3",
+                "topic": "The principles of perioperative anaesthetic care for elective and emergency spinal surgery including: Scoliosis surgery including neurophysiological monitoring, Spinal trauma and the associated complications of spinal cord trauma, Postoperative pain management"
+              },
+              {
+                "code": "2_GA_N_4",
+                "topic": "The anaesthesia for trigeminal neuralgia including thermocoagulation"
+              },
+              {
+                "code": "2_GA_N_5",
+                "topic": "Operative spinal cord monitoring and nerve conduction"
+              },
+              {
+                "code": "2_GA_N_6",
+                "topic": "Peripheral nerve stimulators: assessment of neuromuscular function. Identification of nerves with needle electrode"
+              },
+              {
+                "code": "2_GA_N_7",
+                "topic": "Indications for using neurophysiological monitoring including but not limited to EEG, evoked potentials and ICP measurement, to benefit patients requiring neurosurgery/neuro-critical care"
+              },
+              {
+                "code": "2_GA_N_8",
+                "topic": "The techniques used for recognition and management of air embolism"
+              },
+              {
+                "code": "2_GA_N_9",
+                "topic": "The special risk associated with prion diseases during neurosurgery"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_O",
+            "description": "Applies basic science and clinical anaesthetic principles to patients undergoing cardiac and thoracic surgery",
+            "sub_items": [
+              {
+                "code": "2_GA_O_1",
+                "topic": "Invasive and non-invasive cardiovascular monitoring, and basic interpretation"
+              },
+              {
+                "code": "2_GA_O_2",
+                "topic": "Interprets information from commonly used modalities for advanced haemodynamic monitoring"
+              },
+              {
+                "code": "2_GA_O_3",
+                "topic": "Principles of action, and the use of, intra-aortic balloon counter-pulsation and other assist devices eg LVAD, BiVAD"
+              },
+              {
+                "code": "2_GA_O_4",
+                "topic": "Indications for temporary and permanent cardiac pacing including different modes and advanced functions"
+              },
+              {
+                "code": "2_GA_O_5",
+                "topic": "Principles of antibiotic prophylaxis in patients with cardiac disease"
+              },
+              {
+                "code": "2_GA_O_6",
+                "topic": "Cardiovascular physiology and pharmacology relevant to perioperative management of patients presenting for cardiac surgery"
+              },
+              {
+                "code": "2_GA_O_7",
+                "topic": "Cardiovascular physiology and pharmacology relevant to perioperative management of patients presenting for less invasive procedures eg TAVI"
+              },
+              {
+                "code": "2_GA_O_8",
+                "topic": "Cardiovascular physiology and pharmacology relevant to perioperative management of patients presenting for electrophysiology procedures eg AF/VT ablations, ICD insertion"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_P",
+            "description": "Describes the principles of anaesthesia for on and off bypass cardiac and thoracic surgery",
+            "sub_items": [
+              {
+                "code": "2_GA_P_1",
+                "topic": "Principles of perioperative anaesthetic management of patients for cardiac surgery including post-operative pain management and respiratory support"
+              },
+              {
+                "code": "2_GA_P_2",
+                "topic": "Problems associated with post-cardiac surgery including bleeding and the clinical signs and symptoms of cardiac tamponade, and its management"
+              },
+              {
+                "code": "2_GA_P_3",
+                "topic": "Methods used to cool and re-warm patients during cardiac surgery, and potential complications"
+              },
+              {
+                "code": "2_GA_P_4",
+                "topic": "Principles of cardiopulmonary bypass"
+              },
+              {
+                "code": "2_GA_P_5",
+                "topic": "Anaesthetic and surgical problems associated with 'off pump' cardiac surgery"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_Q",
+            "description": "Provides safe anaesthetic care to ASA 1–3 adults undergoing elective cardiac revascularisation, valvular surgery and cardiology procedures under direct supervision",
+            "sub_items": [
+              {
+                "code": "2_GA_Q_1",
+                "topic": "Perioperative anaesthetic management of patients undergoing less invasive procedures eg TAVI"
+              },
+              {
+                "code": "2_GA_Q_2",
+                "topic": "Management of complications of less invasive procedures eg TAVI"
+              },
+              {
+                "code": "2_GA_Q_3",
+                "topic": "Perioperative management of patients presenting for electrophysiology procedures eg AF/VT ablations, ICD insertion"
+              },
+              {
+                "code": "2_GA_Q_4",
+                "topic": "Management of complications of electrophysiological cardiac procedures"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_R",
+            "description": "Demonstrates safe anaesthetic care for adults requiring non-complex thoracic procedures under direct supervision, including one lung ventilation",
+            "sub_items": [
+              {
+                "code": "2_GA_R_1",
+                "topic": "Specific risks associated with anaesthesia in patients requiring thoracic surgery and precautions to be taken to minimise them including pre-operative optimisation"
+              },
+              {
+                "code": "2_GA_R_2",
+                "topic": "Commonly performed thoracic surgical procedures and the relevant anaesthetic problems associated with these"
+              },
+              {
+                "code": "2_GA_R_3",
+                "topic": "Airway management of a patient undergoing one-lung ventilation and anaesthesia including placement of double lumen endobronchial tubes and bronchial blockers"
+              },
+              {
+                "code": "2_GA_R_4",
+                "topic": "The changes that occur during one lung ventilation and the strategies to manage these"
+              },
+              {
+                "code": "2_GA_R_5",
+                "topic": "The common problems associated with the postoperative care of patient who has had thoracic surgery and the methods that can be used to minimise these"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_S",
+            "description": "Explains the anaesthetic implications of ophthalmic surgery, in particular the penetrating eye injury and the presence of intraocular gas",
+            "sub_items": [
+              {
+                "code": "2_GA_S_1",
+                "topic": "The precautions required for revision surgery in patients who have had a previous injection of intraocular gas"
+              },
+              {
+                "code": "2_GA_S_2",
+                "topic": "The choice of techniques of anaesthesia for patients with penetrating eye injury"
+              },
+              {
+                "code": "2_GA_S_3",
+                "topic": "The operating conditions required for successful outcomes in ophthalmic surgery and how these can be achieved"
+              },
+              {
+                "code": "2_GA_S_4",
+                "topic": "The specific factors in the postoperative care of patients who have had ophthalmic surgery"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_T",
+            "description": "Provides safe anaesthetic care for elective and emergency obstetric patients including those with co-morbidities and obstetric complications with distant supervision",
+            "sub_items": [
+              {
+                "code": "2_GA_T_1",
+                "topic": "The influence of concurrent medical diseases on pregnancy and the management of these patients"
+              },
+              {
+                "code": "2_GA_T_2",
+                "topic": "Analgesia for the labouring parturient"
+              },
+              {
+                "code": "2_GA_T_3",
+                "topic": "Risk factors, recognition and management of massive obstetric haemorrhage including: use of a massive haemorrhage alert system, the use of blood products and cell salvage, the use of uterotonics and point of care coagulation tests, how the physiological changes of pregnancy affect coagulation, particular causes such as genital tract trauma, uterine atony etc"
+              },
+              {
+                "code": "2_GA_T_4",
+                "topic": "Management of venous thromboembolism in pregnancy"
+              },
+              {
+                "code": "2_GA_T_5",
+                "topic": "Risk factors and management of a patient with abnormal placentation"
+              },
+              {
+                "code": "2_GA_T_6",
+                "topic": "Risk factors, recognition and management of a patient with pre-eclampsia and eclampsia"
+              },
+              {
+                "code": "2_GA_T_7",
+                "topic": "Risk factors, recognition and management of amniotic fluid embolus"
+              },
+              {
+                "code": "2_GA_T_8",
+                "topic": "Risk factors, recognition and management of uterine inversion and uterine rupture"
+              },
+              {
+                "code": "2_GA_T_9",
+                "topic": "Risk factors, recognition and management of sepsis in pregnancy"
+              },
+              {
+                "code": "2_GA_T_10",
+                "topic": "Management of pregnant patient presenting for non-obstetric surgery"
+              },
+              {
+                "code": "2_GA_T_11",
+                "topic": "Obstetric and anaesthetic management of multiple pregnancy"
+              },
+              {
+                "code": "2_GA_T_12",
+                "topic": "Management of intrauterine death"
+              },
+              {
+                "code": "2_GA_T_13",
+                "topic": "Management of the complications of central neuroaxial blockade in obstetrics"
+              },
+              {
+                "code": "2_GA_T_14",
+                "topic": "Recognition and management of Post Dural Puncture Headache, including differential diagnoses, complications and treatment options"
+              },
+              {
+                "code": "2_GA_T_15",
+                "topic": "Recognition and understanding of the importance of ongoing national audit of maternal and foetal morbidity and mortality"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_U",
+            "description": "Provides safe general anaesthesia for ASA 1-3 children undergoing non-complex elective and emergency surgery aged 1-5 years with direct supervision, and 5 years and above with distant supervision",
+            "sub_items": [
+              {
+                "code": "2_GA_U_1",
+                "topic": "Anatomical and physiological changes that occur during development from neonate to older child in relation to the conduct of anaesthesia"
+              },
+              {
+                "code": "2_GA_U_2",
+                "topic": "Management of analgesic requirements in children undergoing common surgical procedures"
+              },
+              {
+                "code": "2_GA_U_3",
+                "topic": "Management of children undergoing day case surgery"
+              },
+              {
+                "code": "2_GA_U_4",
+                "topic": "Paediatric management of fluid balance in the peri-operative period including pre-operative dehydration, 3rd space loss, requirement for a laparotomy and post-operative maintenance"
+              },
+              {
+                "code": "2_GA_U_5",
+                "topic": "Peri-operative management of blood products in children"
+              },
+              {
+                "code": "2_GA_U_6",
+                "topic": "Explains the law as it relates to children in respect of Consent, Restraint and Research and the concept of 'Gillick competence'"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_V",
+            "description": "Explains the principles of anaesthetic care for children of all ages with complex medical problems and/or requiring complex surgical procedures",
+            "sub_items": [
+              {
+                "code": "2_GA_V_1",
+                "topic": "The implications for anaesthesia of paediatric medical and surgical problems including major congenital abnormalities (e.g. tracheoesophageal fistula, diaphragmatic hernia, congenital heart disease and syndromes such as Trisomy 21)"
+              },
+              {
+                "code": "2_GA_V_2",
+                "topic": "Perioperative management of children with learning disability and neurodiversity"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_W",
+            "description": "Explains the principles of the general anaesthetic care of neonates",
+            "sub_items": [
+              {
+                "code": "2_GA_W_1",
+                "topic": "The specific factors in preoperative assessment and preparation of neonates for surgery"
+              },
+              {
+                "code": "2_GA_W_2",
+                "topic": "Anaesthetic techniques for neonates"
+              },
+              {
+                "code": "2_GA_W_3",
+                "topic": "Issues with thermoregulation in the newborn and the measures required to prevent hypothermia"
+              },
+              {
+                "code": "2_GA_W_4",
+                "topic": "The anaesthetic management of neonates and infants for minor operations, major elective and emergency surgery"
+              },
+              {
+                "code": "2_GA_W_5",
+                "topic": "The specific anaesthetic and monitoring equipment required for neonates"
+              },
+              {
+                "code": "2_GA_W_6",
+                "topic": "Common problems in the neonatal period requiring anaesthesia and their perioperative management (e.g. inguinal hernia, intestinal obstruction, pyloric stenosis)"
+              },
+              {
+                "code": "2_GA_W_7",
+                "topic": "The problems of the premature and ex-premature neonate"
+              },
+              {
+                "code": "2_GA_W_8",
+                "topic": "The adverse effects of starvation, dehydration and hypoglycaemia in neonates and children"
+              }
+            ]
+          },
+          {
+            "code": "2_GA_X",
+            "description": "Uses total intravenous anaesthesia safely in all areas of clinical anaesthetic practice",
+            "sub_items": [
+              {
+                "code": "2_GA_X_1",
+                "topic": "Pharmacokinetic principles and models for Total Intravenous Anaesthesia (TIVA)"
+              },
+              {
+                "code": "2_GA_X_2",
+                "topic": "Implications of concurrent disease and obesity on use of TIVA"
+              },
+              {
+                "code": "2_GA_X_3",
+                "topic": "Practical aspects of the safe use of TIVA including monitoring and the avoidance of accidental awareness"
+              },
+              {
+                "code": "2_GA_X_4",
+                "topic": "The principles of anaesthesia for middle ear surgery, including but not limited to, use of TIVA and hypotensive techniques"
+              },
+              {
+                "code": "2_GA_X_5",
+                "topic": "Use of TIVA in children"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "RA",
+        "name": "Regional Anaesthesia",
+        "key_capabilities": [
+          {
+            "code": "2_RA_A",
+            "description": "Performs ultrasound-guided brachial plexus blocks",
+            "sub_items": [
+              {
+                "code": "2_RA_A_1",
+                "topic": "Anatomy and sonoanatomy of the brachial plexus"
+              },
+              {
+                "code": "2_RA_A_2",
+                "topic": "Use and complications of upper limb blocks"
+              },
+              {
+                "code": "2_RA_A_3",
+                "topic": "Pharmacology of local anaesthetic drugs and adjuvants and their clinical applications"
+              }
+            ]
+          },
+          {
+            "code": "2_RA_B",
+            "description": "Performs ultrasound-guided fascial plane blocks for the chest or abdominal wall",
+            "sub_items": [
+              {
+                "code": "2_RA_B_1",
+                "topic": "Chest wall fascial plane block techniques including relevant sonoanatomy, indications and complications"
+              },
+              {
+                "code": "2_RA_B_2",
+                "topic": "Analgesia for rib fractures including anatomy and sonoanatomy of erector spinae, paravertebral and serratus anterior blocks and use of thoracic epidural"
+              },
+              {
+                "code": "2_RA_B_3",
+                "topic": "Abdominal wall fascial plane block techniques including relevant sonoanatomy, indications and complications eg rectus sheath, TAP and quadratus lumborum"
+              },
+              {
+                "code": "2_RA_B_4",
+                "topic": "Blocks for lower abdominal/urological surgery including inguinal, penile, caudal and pudendal nerve blocks"
+              }
+            ]
+          },
+          {
+            "code": "2_RA_C",
+            "description": "Demonstrates how to achieve an optimal ultrasound image and recognises common ultrasound artefacts",
+            "sub_items": [
+              {
+                "code": "2_RA_C_1",
+                "topic": "Basic principles of ultrasound and its application"
+              },
+              {
+                "code": "2_RA_C_2",
+                "topic": "Advantages of ultrasound guided blocks"
+              }
+            ]
+          },
+          {
+            "code": "2_RA_D",
+            "description": "Describes ophthalmic blocks for patients undergoing awake ophthalmic surgery",
+            "sub_items": [
+              {
+                "code": "2_RA_D_1",
+                "topic": "Applied anatomy required for insertion of local anaesthetic blocks for ophthalmic surgery"
+              },
+              {
+                "code": "2_RA_D_2",
+                "topic": "Techniques of local anaesthesia available for ophthalmic surgery including their advantages, disadvantages and indications with particular reference to: Sub-tenon's block"
+              },
+              {
+                "code": "2_RA_D_3",
+                "topic": "The oculo-cardiac reflex, its treatment and prevention"
+              },
+              {
+                "code": "2_RA_D_4",
+                "topic": "The physiological mechanisms which control intraocular pressure"
+              },
+              {
+                "code": "2_RA_D_5",
+                "topic": "The pharmacology of drugs used to reduce intraocular pressure"
+              }
+            ]
+          },
+          {
+            "code": "2_RA_E",
+            "description": "Involves the patient in planning and understanding potential complications of regional anaesthesia",
+            "sub_items": [
+              {
+                "code": "2_RA_E_1",
+                "topic": "The indications and contraindications for regional anaesthesia and peripheral nerve blocks in multiply injured patients for analgesia, both initially and perioperatively"
+              },
+              {
+                "code": "2_RA_E_2",
+                "topic": "Anatomy and sonoanatomy of lower limb blocks. Use and complications of these blocks including but not exclusively fascia-iliaca, and peri-capsular nerve groups (PENG)"
+              },
+              {
+                "code": "2_RA_E_3",
+                "topic": "Advantages and disadvantages, techniques and complications (including their management) of a wide variety of blocks including, but not exclusively: central neuraxial blockade"
+              },
+              {
+                "code": "2_RA_E_4",
+                "topic": "Anatomy and sonoanatomy for awake carotid endarterectomy, including superficial, intermediate and deep cervical plexus blocks. Contraindications and complications of these procedures"
+              },
+              {
+                "code": "2_RA_E_5",
+                "topic": "The choice of local anaesthetic agents, opioids, and other additives and techniques of administration"
+              },
+              {
+                "code": "2_RA_E_6",
+                "topic": "Management of regional blocks in children including but not exclusively caudal, epidural, spinal, penile, ilioinguinal and TAP blocks"
+              },
+              {
+                "code": "2_RA_E_7",
+                "topic": "Best practices for safety and quality in regional anaesthesia"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "RT",
+        "name": "Resuscitation and Transfer",
+        "key_capabilities": [
+          {
+            "code": "2_RT_A",
+            "description": "Leads a multidisciplinary resuscitation team from the initial assessment and management of a critically ill patient, through to handover to Critical Care or another specialist team",
+            "sub_items": [
+              {
+                "code": "2_RT_A_1",
+                "topic": "Recognition and management of a patient with an unstable cervical spine"
+              },
+              {
+                "code": "2_RT_A_2",
+                "topic": "Recognises the deteriorating perioperative patient"
+              }
+            ]
+          },
+          {
+            "code": "2_RT_B",
+            "description": "Maintains contemporary knowledge and skills required for the delivery of successful resuscitation",
+            "sub_items": [
+              {
+                "code": "2_RT_B_1",
+                "topic": "Interpretation of arrhythmias seen in the peri-arrest period, including: Narrow complex tachycardias, Broad complex tachycardias, Atrial fibrillation, SVT, Bradycardia, 1st 2nd and 3rd degree heart block"
+              },
+              {
+                "code": "2_RT_B_2",
+                "topic": "The pharmacology of drugs used to treat common arrhythmias, including: Adenosine"
+              },
+              {
+                "code": "2_RT_B_3",
+                "topic": "Indications/management of cardioversion and defibrillation"
+              },
+              {
+                "code": "2_RT_B_4",
+                "topic": "The indication for, and principles of, pacing including percussion, external and transvenous"
+              },
+              {
+                "code": "2_RT_B_5",
+                "topic": "Indications/management of thrombolysis"
+              },
+              {
+                "code": "2_RT_B_6",
+                "topic": "Recognition/management of anaphylaxis and allergy"
+              },
+              {
+                "code": "2_RT_B_7",
+                "topic": "Indications/management of therapeutic hypothermia after cardiac arrest"
+              },
+              {
+                "code": "2_RT_B_8",
+                "topic": "Indications/management of: Open chest cardiac compressions, Resuscitative thoracotomy"
+              },
+              {
+                "code": "2_RT_B_9",
+                "topic": "The principles of managing cardiac arrest in the prone position"
+              },
+              {
+                "code": "2_RT_B_10",
+                "topic": "Institutes appropriate measures to stabilise the deteriorating patient"
+              }
+            ]
+          },
+          {
+            "code": "2_RT_C",
+            "description": "Demonstrates resuscitation skills in neonates and children",
+            "sub_items": [
+              {
+                "code": "2_RT_C_1",
+                "topic": "Management of children with multiple injuries, comparing and contrasting with that of adults"
+              },
+              {
+                "code": "2_RT_C_2",
+                "topic": "The differences in aetiology of cardiac arrest between adults and children"
+              },
+              {
+                "code": "2_RT_C_3",
+                "topic": "Indications for, and use of, cuffed and uncuffed tubes in the critically ill child requiring tracheal intubation"
+              },
+              {
+                "code": "2_RT_C_4",
+                "topic": "Obstetric and anaesthetic management of a premature delivery"
+              }
+            ]
+          },
+          {
+            "code": "2_RT_D",
+            "description": "Undertakes discussions with patients, families and colleagues to aid decision making on resuscitation, including DNACPR 'do not attempt cardiopulmonary resuscitation' orders",
+            "sub_items": [
+              {
+                "code": "2_RT_D_1",
+                "topic": "The specific ethical and ethnic issues associated with managing the multiply injured patient, including issues that relate to brain stem death and organ donation"
+              },
+              {
+                "code": "2_RT_D_2",
+                "topic": "The ethical issues related to patient transfer, including the need to brief patients and their relatives"
+              }
+            ]
+          },
+          {
+            "code": "2_RT_E",
+            "description": "Demonstrates knowledge and skills in resuscitation of the patient with major trauma",
+            "sub_items": [
+              {
+                "code": "2_RT_E_1",
+                "topic": "Role of the anaesthetist within the multi-disciplinary trauma team and structured approach to care"
+              }
+            ]
+          },
+          {
+            "code": "2_RT_F",
+            "description": "Manages inter–hospital transfers of adults and children by land, including time-critical transfers, in line with local and regional policy",
+            "sub_items": [
+              {
+                "code": "2_RT_F_1",
+                "topic": "Organisation/management of safe transfer of patients with a brain injury"
+              },
+              {
+                "code": "2_RT_F_2",
+                "topic": "Organisation/management of safe transfer of patients to minimise risk"
+              },
+              {
+                "code": "2_RT_F_3",
+                "topic": "Outlines the hazards associated with Interhospital transfer, including the causes/management of patient instability"
+              },
+              {
+                "code": "2_RT_F_4",
+                "topic": "Explains how critical illness affects the risk of transfer"
+              },
+              {
+                "code": "2_RT_F_5",
+                "topic": "Explains how time-critical elements may influence risks to the patient and transfer personnel and how these should be managed to reduce them"
+              },
+              {
+                "code": "2_RT_F_6",
+                "topic": "Explains the critical care equipment used during transfer including: Ventilators, Infusion pumps, Monitoring"
+              },
+              {
+                "code": "2_RT_F_7",
+                "topic": "Understand the safety implications of electrical and hydraulic equipment that may be used during patient transfer"
+              },
+              {
+                "code": "2_RT_F_8",
+                "topic": "The management of patients who develop sudden airway difficulties whilst in transit (both in the intubated and un-intubated patient)"
+              },
+              {
+                "code": "2_RT_F_9",
+                "topic": "Awareness of the laws relating to deaths in transit"
+              },
+              {
+                "code": "2_RT_F_10",
+                "topic": "Outlines the regional protocols for organising transfers between units"
+              },
+              {
+                "code": "2_RT_F_11",
+                "topic": "Outlines the roles and responsibilities of all staff accompanying the patient during transfer including ambulance technicians and paramedics"
+              },
+              {
+                "code": "2_RT_F_12",
+                "topic": "Discusses the Importance of audit, critical incident reporting and appropriate research"
+              },
+              {
+                "code": "2_RT_F_13",
+                "topic": "Outlines the specific considerations for transfer of patients with specific clinical conditions, including: Critically ill medical patients"
+              }
+            ]
+          },
+          {
+            "code": "2_RT_G",
+            "description": "Manages the resuscitation, stabilisation, and transfer of patients with acute neurological deterioration",
+            "sub_items": [
+              {
+                "code": "2_RT_G_1",
+                "topic": "Principles of management of acute spinal cord injury"
+              },
+              {
+                "code": "2_RT_G_2",
+                "topic": "The anaesthetic implications of previous spinal cord trauma"
+              },
+              {
+                "code": "2_RT_G_3",
+                "topic": "Demonstrates understanding of the neurocritical care management of traumatic brain injury including: Indications for ventilation, Recognition and management of raised ICP, Cerebral protection strategies, Fluid and electrolyte balance in the head injured patient, Systemic effects of traumatic brain injury, CNS monitoring including ICP, jugular bulb saturation"
+              },
+              {
+                "code": "2_RT_G_4",
+                "topic": "Describes the control of status epilepticus"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "PS",
+        "name": "Procedural Sedation",
+        "key_capabilities": [
+          {
+            "code": "2_PS_A",
+            "description": "Utilises appropriate sedation techniques by a variety of routes of administration and multiple drug combinations, including target-controlled infusions",
+            "sub_items": [
+              {
+                "code": "2_PS_A_1",
+                "topic": "Identification of different levels of sedation (minimal/conscious/deep)"
+              },
+              {
+                "code": "2_PS_A_2",
+                "topic": "Indications/management of deep sedation and the associated risks"
+              },
+              {
+                "code": "2_PS_A_3",
+                "topic": "Pharmacology of drugs used for sedation, including those given as infusions and multiple drug boluses"
+              },
+              {
+                "code": "2_PS_A_4",
+                "topic": "Describes the advantages and disadvantages of sedation techniques for specific subspecialty procedures eg ophthalmic, neuro and dental procedures"
+              },
+              {
+                "code": "2_PS_A_5",
+                "topic": "Options for alternative routes of delivery of drugs used for conscious sedation including intra-nasal and rectal"
+              }
+            ]
+          },
+          {
+            "code": "2_PS_B",
+            "description": "Utilises sedation protocols and scoring systems",
+            "sub_items": [
+              {
+                "code": "2_PS_B_1",
+                "topic": "Sedation scoring systems used is adult, paediatric and special needs settings"
+              },
+              {
+                "code": "2_PS_B_2",
+                "topic": "Current standards and guidelines relating to equipment, staffing and monitoring (including limitations) required for delivery of safe procedural sedation"
+              },
+              {
+                "code": "2_PS_B_3",
+                "topic": "Awareness of appropriate discharge criteria following procedural sedation"
+              }
+            ]
+          },
+          {
+            "code": "2_PS_C",
+            "description": "Explains the risks of delivering sedation outside the operating theatre and acts to mitigate these risks",
+            "sub_items": [
+              {
+                "code": "2_PS_C_1",
+                "topic": "Awareness of the unpredictable nature of sedation techniques in the extremes of life and strategies for safe delivery"
+              },
+              {
+                "code": "2_PS_C_2",
+                "topic": "Indications/contraindications and risks of sedation for patients in the non-theatre environment"
+              }
+            ]
+          },
+          {
+            "code": "2_PS_D",
+            "description": "Recognises when the use of sedation is inappropriate and formulates an alternative safe plan",
+            "sub_items": [
+              {
+                "code": "2_PS_D_1",
+                "topic": "Knowledge of clinical and procedural specific factors which may prevent delivery of safe sedation"
+              },
+              {
+                "code": "2_PS_D_2",
+                "topic": "Knowledge of alternative options when sedation cannot be delivered appropriately"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "PA",
+        "name": "Pain",
+        "key_capabilities": [
+          {
+            "code": "2_PA_A",
+            "description": "Utilises a multi-disciplinary approach to the management of complex pain within a biopsychosocial model of care",
+            "sub_items": [
+              {
+                "code": "2_PA_A_1",
+                "topic": "Assessment and management of acute non-surgical pain"
+              },
+              {
+                "code": "2_PA_A_2",
+                "topic": "Organisation of multi-disciplinary management approach of chronic pain"
+              },
+              {
+                "code": "2_PA_A_3",
+                "topic": "Effect of genetics and cultural differences as well as mental health and adverse childhood experiences on clinical pain perception and management"
+              }
+            ]
+          },
+          {
+            "code": "2_PA_B",
+            "description": "Can confidently manage acute pain in the whole perioperative pathway in a timely manner",
+            "sub_items": [
+              {
+                "code": "2_PA_B_1",
+                "topic": "Assessment of pain including use of pain assessment tools"
+              },
+              {
+                "code": "2_PA_B_2",
+                "topic": "Management of postoperative pain including management of those patients with complex analgesic needs"
+              },
+              {
+                "code": "2_PA_B_3",
+                "topic": "Use of adjuvant analgesics, regional anaesthesia, and wound infiltration techniques"
+              },
+              {
+                "code": "2_PA_B_4",
+                "topic": "Assessment and management of acute pain in special groups"
+              }
+            ]
+          },
+          {
+            "code": "2_PA_C",
+            "description": "Is able to assess patients, interpret investigations and initiate management of chronic malignant and non-malignant pain in a timely manner under distant supervision",
+            "sub_items": [
+              {
+                "code": "2_PA_C_1",
+                "topic": "Mechanisms of pain; nociceptive (somatic and visceral), neuropathic, and nociplastic pain"
+              },
+              {
+                "code": "2_PA_C_2",
+                "topic": "Assessment/management of chronic pain in adults including both chronic primary pain and chronic secondary pain"
+              },
+              {
+                "code": "2_PA_C_3",
+                "topic": "Assessment/management of cancer pain in adults"
+              },
+              {
+                "code": "2_PA_C_4",
+                "topic": "Anatomy of ascending and descending pain pathways and their relevance to the pharmacological management of pain"
+              }
+            ]
+          },
+          {
+            "code": "2_PA_D",
+            "description": "Can assess and manage acute on chronic and chronic inpatient pain in adults and recognise when referral to specialist pain services is appropriate",
+            "sub_items": [
+              {
+                "code": "2_PA_D_1",
+                "topic": "Advanced pharmacology of drugs used to manage pain including neuropathic pain"
+              },
+              {
+                "code": "2_PA_D_2",
+                "topic": "Assessment and management of patients with known chronic pain undergoing acute surgical procedures"
+              }
+            ]
+          },
+          {
+            "code": "2_PA_E",
+            "description": "Identify barriers to effective pain management including those related to patient beliefs, society, culture, and healthcare provision"
+          },
+          {
+            "code": "2_PA_F",
+            "description": "Explains the risk factors for persistent post-surgical pain including measures to minimise its occurrence"
+          }
+        ]
+      },
+      {
+        "code": "ICM",
+        "name": "Intensive Care Medicine",
+        "key_capabilities": [
+          {
+            "code": "2_IC_A",
+            "description": "Recognises the limitations of intensive care; employs appropriate admission criteria",
+            "sub_items": [
+              {
+                "code": "2_IC_A_1",
+                "topic": "Discusses requirements for organ support and its limitations"
+              }
+            ]
+          },
+          {
+            "code": "2_IC_B",
+            "description": "Performs safely and effectively the clinical invasive procedures required to maintain respiratory, cardiovascular, and renal support"
+          },
+          {
+            "code": "2_IC_C",
+            "description": "Recognises, assesses, and initiates management for acutely ill adults across the spectrum of single or multiple organ failure",
+            "sub_items": [
+              {
+                "code": "2_IC_C_1",
+                "topic": "Anatomy relevant to the range of practical procedures required in intensive care medicine"
+              },
+              {
+                "code": "2_IC_C_2",
+                "topic": "Indications for postoperative ventilation"
+              },
+              {
+                "code": "2_IC_C_3",
+                "topic": "Management of the patient with respiratory failure"
+              },
+              {
+                "code": "2_IC_C_4",
+                "topic": "Management of the patient with cardiac dysfunction"
+              },
+              {
+                "code": "2_IC_C_5",
+                "topic": "Management of the patient with neurological deterioration"
+              },
+              {
+                "code": "2_IC_C_6",
+                "topic": "Management of the patient with renal dysfunction"
+              },
+              {
+                "code": "2_IC_C_7",
+                "topic": "Management of the patient with liver dysfunction"
+              },
+              {
+                "code": "2_IC_C_8",
+                "topic": "Management of the patient with gastro-intestinal dysfunction"
+              },
+              {
+                "code": "2_IC_C_9",
+                "topic": "Management of the patient with an endocrine emergency: Diabetes mellitus/insipidus, Thyroid, Adrenal"
+              },
+              {
+                "code": "2_IC_C_10",
+                "topic": "Management of the patient with a haematological issue including: Haematological malignancies, Congenital and acquired blood disorders, Anaemia, Thrombocytopenia, Abnormalities of coagulation, Blood bourne viruses including hepatitides and HIV"
+              },
+              {
+                "code": "2_IC_C_11",
+                "topic": "Knowledge of enteral and parenteral nutritional formulas in intensive care: Principles, Risks, Pre and post pyloric feeding, Consequences of overfeeding, Changes in intestinal blood flow with injury/sepsis/critical illness"
+              }
+            ]
+          },
+          {
+            "code": "2_IC_D",
+            "description": "Recognises the acutely ill child and initiates management of paediatric emergencies"
+          },
+          {
+            "code": "2_IC_E",
+            "description": "Recognises and manages the patient with sepsis and employs local infection control policies",
+            "sub_items": [
+              {
+                "code": "2_IC_E_1",
+                "topic": "Recognition and management of the patient with sepsis"
+              },
+              {
+                "code": "2_IC_E_2",
+                "topic": "Antimicrobials, antivirals, and antifungals: principles of action; choice of drug"
+              },
+              {
+                "code": "2_IC_E_3",
+                "topic": "Antibiotic resistance and stewardship"
+              },
+              {
+                "code": "2_IC_E_4",
+                "topic": "Antibiotic prophylaxis against surgical infection including prevention of surgical site infection"
+              }
+            ]
+          },
+          {
+            "code": "2_IC_F",
+            "description": "Undertakes and evaluates laboratory and clinical imaging investigations to manage patients while critically ill during their intensive care stay",
+            "sub_items": [
+              {
+                "code": "2_IC_F_1",
+                "topic": "Interpretation of investigations and monitoring techniques to aid the diagnosis and management of the critically ill patient"
+              }
+            ]
+          },
+          {
+            "code": "2_IC_G",
+            "description": "Manages the medical/surgical needs and organ support of patients during their critical illness, including the holistic care of patients and relatives",
+            "sub_items": [
+              {
+                "code": "2_IC_G_1",
+                "topic": "Management of the continuing needs of patients in critical care including organ support"
+              }
+            ]
+          },
+          {
+            "code": "2_IC_H",
+            "description": "Plans and communicates the appropriate discharge of patients from intensive care to healthcare professionals, patients, and relatives",
+            "sub_items": [
+              {
+                "code": "2_IC_H_1",
+                "topic": "Ability to plan and communicate decisions for care of critically unwell patients with relatives and other healthcare workers, including discharge, escalation, and ceilings of care"
+              }
+            ]
+          },
+          {
+            "code": "2_IC_I",
+            "description": "Manages end of life care within the intensive care environment with patients, relatives, and the multi-professional team",
+            "sub_items": [
+              {
+                "code": "2_IC_I_1",
+                "topic": "To facilitate sensitive discussions, considering the views of patients and relatives, about the process of withholding or withdrawing life sustaining treatment and the provision for palliative care"
+              },
+              {
+                "code": "2_IC_I_2",
+                "topic": "Manages the palliative care of those with end-stage disease"
+              }
+            ]
+          },
+          {
+            "code": "2_IC_J",
+            "description": "Liaises with transplant services when appropriate, can perform brain stem death testing and provides the physiological support of the donor",
+            "sub_items": [
+              {
+                "code": "2_IC_J_1",
+                "topic": "Management of organ donation in critical care"
+              }
+            ]
+          },
+          {
+            "code": "2_IC_K",
+            "description": "Supports clinical staff outside the ICU to enable the early detection of the deteriorating patient",
+            "sub_items": [
+              {
+                "code": "2_IC_K_1",
+                "topic": "Understands risk scoring systems in the context of the deteriorating patient"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
