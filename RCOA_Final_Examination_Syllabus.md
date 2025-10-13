@@ -653,10 +653,71 @@ Published: 2024-10-22
 
 ## KEY ABBREVIATIONS
 
-| Abbreviation | Full name |
-
-| --- | --- |
-
-
-
-ALI/ARDS: Acute Lung Injury/Distress Syndrome | ALS/APLS/EPLS: Advanced Life Support | APACHE/POSSUM: Severity scoring | ASA: American Society Anesthesiologists | BIS: Bispectral index | CPEX: Cardiopulmonary exercise testing | CSE: Combined Spinal Epidural | CVP: Central venous pressure | ECG/ECHO/EEG: Electro- cardiogram/echocardiogram/encephalogram | GCS: Glasgow Coma Score | ICP: Intracranial pressure | IPPV: Intermittent positive pressure ventilation | IVRA: IV Regional Anaesthesia | MAC: Minimum alveolar concentration | MH: Malignant hyperpyrexia | NAI: Non-accidental injury | NCEPOD: National Confidential Enquiry Perioperative Deaths | NSAID: Non-steroid anti-inflammatory | PCA: Patient Controlled Analgesia | PEA: Pulseless Electrical Activity | PONV: Postoperative nausea/vomiting | RSI: Rapid sequence induction | SpO2: Oxygen saturation | TCI: Target Controlled Infusions | TOE: Transoesophageal Echocardiogram
+| Abbreviation | Full term                                                                             |
+| ------------ | ------------------------------------------------------------------------------------- |
+| ALI          | Acute Lung Injury                                                                     |
+| ALS          | Advanced Life Support                                                                 |
+| APACHE       | Acute Physiology and Chronic Health Evaluation (Score)                                |
+| APLS         | Advanced Paediatric Life Support                                                      |
+| ARDS         | Acute Respiratory Distress Syndrome                                                   |
+| ASA          | American Society of Anesthesiologists                                                 |
+| ASD          | Atrial septal defect                                                                  |
+| AV           | Aortic Valve                                                                          |
+| BE           | Base excess                                                                           |
+| BIS          | Bispectral index                                                                      |
+| BP           | Blood pressure                                                                        |
+| BMI          | Body mass index                                                                       |
+| BNF          | British national formulary                                                            |
+| CFAM         | Cerebral function analysis monitor                                                    |
+| CFM          | Cerebral function monitor                                                             |
+| CO2          | Carbon dioxide                                                                        |
+| COPD         | Chronic Obstructive Pulmonary Disease                                                 |
+| CPEX         | Cardiopulmonary exercise testing                                                      |
+| CSE          | Combined Spinal Epidural                                                              |
+| CSF          | Cerebro spinal fluid                                                                  |
+| CSM          | Committee on Safety of Medicines                                                      |
+| CT           | Computerised tomograms                                                                |
+| CVP          | Central venous pressure                                                               |
+| ECG          | Electrocardiogram                                                                     |
+| ECHO         | Echocardiogram                                                                        |
+| EEG          | Electroencephalogram                                                                  |
+| EMG          | Electromyogram                                                                        |
+| ENT          | Ear, Nose and Throat,                                                                 |
+| EPLS         | European Paediatric Life Support                                                      |
+| ERPC         | Evacuation of Retained Products of Conception                                         |
+| GCS          | Glasgow Coma Score                                                                    |
+| GMC          | General Medical Council                                                               |
+| Hb           | Haemoglobin                                                                           |
+| IAC          | Initial assessment of competence                                                      |
+| IDD          | Intrathecal drug delivery                                                             |
+| IPPV         | Intermittent positive pressure ventilation                                            |
+| IRMER        | Ionisation Radiation (Medical Exposure) Regulations                                   |
+| IT           | Information technology                                                                |
+| IVRA         | Intravenous Regional Anaesthesia                                                      |
+| LiDCO        | Lithium indicator dilution cardiac output                                             |
+| MAC          | Minimum alveolar concentration                                                        |
+| MH           | Malignant hyperpyrexia                                                                |
+| MRI          | Magnetic resonance imaging                                                            |
+| NAI          | Non-accidental Injury                                                                 |
+| NCEPOD       | National Confidential Enquiry into Perioperative Deaths                               |
+| NICE         | National Institute for Health and Clinical Excellence                                 |
+| NO           | Nitric oxide                                                                          |
+| NSAID        | Non-steroid anti-inflammatory drug                                                    |
+| ODM          | Oesophageal Doppler Monitor                                                           |
+| PCA          | Patient Controlled Analgesia                                                          |
+| PEA          | Pulseless Electrical Activity                                                         |
+| PFO          | Patent foramen ovale                                                                  |
+| PiCCO        | Pulse Contour Continuous Cardiac Output                                               |
+| PONV         | Postoperative nausea and vomiting                                                     |
+| POSSUM       | Physiological and Operative Severity score for enumeration of Mortality and Morbidity |
+| PSI          | Pounds per square inch                                                                |
+| Ref          | Reference                                                                             |
+| RS           | Respiratory system                                                                    |
+| RSI          | Rapid sequence induction                                                              |
+| SIADH        | Syndrome of Inappropriate Anti-Diuretic Hormone                                       |
+| SpO2         | Saturation of haemoglobin with oxygen                                                 |
+| SVP          | Saturated vapour pressure                                                             |
+| TCI          | Target Controlled Infusions                                                           |
+| TOE          | Transoesophageal Echocardiogram                                                       |
+| VSD          | Ventricular septal defect                                                             |
+| WCC          | White cell count                                                                      |
